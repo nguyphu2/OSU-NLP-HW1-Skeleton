@@ -1,0 +1,18 @@
+# Virtual environment
+a1venv/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Zip artifacts
+build_glove_vectors.zip
+
+# OS files
+.DS_Store
+Thumbs.db
